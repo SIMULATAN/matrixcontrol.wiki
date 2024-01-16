@@ -1,0 +1,2 @@
+In order to connect to the COMx port with the relay server running on windows, use this address: `\\.\COMx`
+On Linux, use `/dev/ttyUSBx`. Don't forget to set the permissions! (`sudo chmod 666 /dev/ttyUSBx`)
